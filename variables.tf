@@ -4,12 +4,12 @@ variable "region" {
 }
 
 variable "bucket_name" {
-  description = "Nombre único y dinámico para el bucket S3"
+  description = "Nombre para el bucket S3"
   type        = string
 }
 
 variable "student_name" {
-  description = "Nombre del estudiante para el HTML y etiquetas"
+  description = "Nombre del estudiante osea yo"
   type        = string
 }
 
